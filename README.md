@@ -6,7 +6,10 @@ CampusMind is an intelligent academic learning and planning platform designed to
 Instead of relying on a single chatbot, CampusMind uses a coordinated multi-agent AI architecture where specialised agents work together to deliver personalised academic assistance.
 
 ---
+## Prototype Link: 
+https://campusmind-ai-eight.vercel.app/
 
+---
 ##  Key Features
 
 ### 1.  Multi-Agent AI Academic System
